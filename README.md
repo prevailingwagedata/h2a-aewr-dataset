@@ -9,6 +9,7 @@ The H-2A Adverse Effect Wage Rates published by the U.S. Department of Labor for
 - **Unit:** US dollars per hour
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for this compilation. The underlying rates are U.S. government data.
 - **Publisher:** Visa Wage Data (https://visawagedata.com)
+- **Also on:** [Zenodo](https://doi.org/10.5281/zenodo.24858114) · [Kaggle](https://www.kaggle.com/datasets/prevailingwagedata/h-2a-wage-rates-aewr-by-state-2026-2027)
 
 ## Files
 
