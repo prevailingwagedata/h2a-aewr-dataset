@@ -1,0 +1,47 @@
+{
+  "name": "h2a-aewr-2026-2027",
+  "title": "H-2A Adverse Effect Wage Rates (AEWR) by State, 2026–2027",
+  "version": "1.0.0",
+  "homepage": "https://visawagedata.com",
+  "licenses": [{ "name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/" }],
+  "contributors": [{ "title": "Visa Wage Data", "path": "https://visawagedata.com", "email": "contact@visawagedata.com", "role": "publisher" }],
+  "sources": [{ "title": "U.S. Department of Labor, OFLC, 2026–2027 Adverse Effect Wage Rates", "path": "https://flag.dol.gov/wage-data/adverse-effect-wage-rates" }],
+  "keywords": ["H-2A", "AEWR", "farmworkers", "agriculture", "wages", "United States"],
+  "resources": [
+    {
+      "name": "aewr-field-livestock",
+      "path": "h2a-aewr-field-livestock-2026-2027.csv",
+      "format": "csv", "mediatype": "text/csv", "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "state", "type": "string" },
+          { "name": "state_code", "type": "string", "description": "Two-digit FIPS code" },
+          { "name": "us_worker_aewr_skill_level_1", "type": "number", "description": "USD per hour" },
+          { "name": "us_worker_aewr_skill_level_2", "type": "number", "description": "USD per hour" },
+          { "name": "h2a_aewr_skill_level_1", "type": "number", "description": "USD per hour, after housing adjustment" },
+          { "name": "h2a_aewr_skill_level_2", "type": "number", "description": "USD per hour, after housing adjustment" },
+          { "name": "housing_adjustment", "type": "number", "description": "Hourly adverse compensation adjustment, USD" }
+        ],
+        "primaryKey": ["state_code"]
+      }
+    },
+    {
+      "name": "aewr-by-occupation",
+      "path": "h2a-aewr-by-occupation-2026-2027.csv",
+      "format": "csv", "mediatype": "text/csv", "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "state", "type": "string" },
+          { "name": "state_code", "type": "string" },
+          { "name": "soc_code", "type": "string" },
+          { "name": "occupation", "type": "string" },
+          { "name": "us_worker_aewr_skill_level_1", "type": "number" },
+          { "name": "us_worker_aewr_skill_level_2", "type": "number" },
+          { "name": "h2a_aewr_skill_level_1", "type": "number" },
+          { "name": "h2a_aewr_skill_level_2", "type": "number" }
+        ],
+        "primaryKey": ["state_code", "soc_code"]
+      }
+    }
+  ]
+}

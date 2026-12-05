@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "H-2A Adverse Effect Wage Rates (AEWR) by State, 2026–2027"
+authors:
+  - name: "Visa Wage Data"
+    website: "https://visawagedata.com"
+    email: "contact@visawagedata.com"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+url: "https://visawagedata.com"
+abstract: >-
+  H-2A Adverse Effect Wage Rates for the 2026–2027 wage year published by the
+  U.S. Department of Labor (OFLC), for H-2A workers and U.S. workers in
+  corresponding employment, Skill Levels I and II, by state and occupation.
+keywords:
+  - H-2A
+  - adverse effect wage rate
+  - AEWR
+  - farmworkers
+  - agricultural labor
+  - wages

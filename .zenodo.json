@@ -1,0 +1,15 @@
+{
+  "title": "H-2A Adverse Effect Wage Rates (AEWR) by State, 2026–2027",
+  "upload_type": "dataset",
+  "description": "<p>The H-2A Adverse Effect Wage Rates published by the U.S. Department of Labor (OFLC) for the 2026–2027 wage year, as clean CSV files: field and livestock workers by state (54 rows) and all published occupations by state (972 rows, 18 SOC codes). Rates for H-2A workers and for U.S. workers in corresponding employment, Skill Levels I and II, with the housing adjustment.</p><p>A new version will follow when DOL publishes the court-ordered new AEWR rule. Current rates and back-pay calculator: <a href=\"https://visawagedata.com\">visawagedata.com</a>.</p>",
+  "creators": [{ "name": "Visa Wage Data" }],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["H-2A", "adverse effect wage rate", "AEWR", "farmworkers", "agricultural labor", "wages"],
+  "related_identifiers": [
+    { "identifier": "https://visawagedata.com", "relation": "isSupplementTo" },
+    { "identifier": "https://flag.dol.gov/wage-data/adverse-effect-wage-rates", "relation": "isDerivedFrom" }
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}
