@@ -1,5 +1,7 @@
 # H-2A Adverse Effect Wage Rates (AEWR) by State, 2026–2027
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24858114.svg)](https://doi.org/10.5281/zenodo.24858114)
+
 The H-2A Adverse Effect Wage Rates published by the U.S. Department of Labor for the 2026–2027 wage year, in clean, machine-readable CSV files: one row per state for field and livestock workers, and one row per state and occupation.
 
 - **Coverage:** 50 states, the District of Columbia, Guam, Puerto Rico and the U.S. Virgin Islands (54 areas)
@@ -49,6 +51,6 @@ Following a court order, DOL must issue new AEWR rules by December 30, 2026, and
 
 ## Citation
 
-> Visa Wage Data (2026). *H-2A Adverse Effect Wage Rates (AEWR) by State, 2026–2027* [Data set]. https://visawagedata.com
+> Visa Wage Data (2026). *H-2A Adverse Effect Wage Rates (AEWR) by State, 2026–2027* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24858114
 
 Questions or corrections: contact@visawagedata.com
